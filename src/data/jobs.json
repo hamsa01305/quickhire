@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "Infosys",
+    "salary": "₹6 LPA",
+    "type": "Full-Time",
+    "location": "Mysuru",
+    "description": "Develop responsive web applications using React."
+  },
+  {
+    "id": 2,
+    "title": "Java Developer",
+    "company": "TCS",
+    "salary": "₹5.5 LPA",
+    "type": "Full-Time",
+    "location": "Bengaluru",
+    "description": "Build enterprise Java applications."
+  },
+  {
+    "id": 3,
+    "title": "Python Developer",
+    "company": "Wipro",
+    "salary": "₹6 LPA",
+    "type": "Remote",
+    "location": "Remote",
+    "description": "Develop backend APIs using Python."
+  }
+]
